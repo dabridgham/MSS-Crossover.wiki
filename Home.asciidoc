@@ -4,6 +4,8 @@ Hopefully it's fairly straightforward how to build the board.  The diodes and tr
 
 Here is the BoM as https://github.com/dabridgham/MSS-Crossover/blob/main/mss-crossover.csv[csv].  Or here is a https://www.digikey.com/en/mylists/list/YA094L6JHN[parts list] on DigiKey if you want to order from them.
 
+And boards are available from https://oshpark.com/shared_projects/RY2Ump9T[OSHPark] if you don't want to use your own board vendor.
+
 image::https://github.com/dabridgham/MSS-Crossover/assets/25225521/f800917d-786b-4166-8d80-da4a7477e75c[board render]
 
 == Build Notes
